@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>壹個ABOX 全部商品</title>
+<meta name="description" content="壹個ABOX：台灣自產自銷的高透光壓克力展示盒，黏合一體免組裝，適用樂高與各式收藏。">
+<link rel="icon" href="images/logo.jpg">
+<script>if(window.innerWidth<=760){location.replace('m/shop.html'+location.search+location.hash);}</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=Noto+Sans+TC:wght@400;700;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFF3D6;color:#1B1B2F;font-family:'Noto Sans TC',sans-serif;line-height:1.7;background-image:radial-gradient(#F0D9A0 2px,transparent 2px);background-size:16px 16px}
+a{color:inherit}
+</style>
+
+</head>
+<body>
+<div style="max-width:1280px;margin:0 auto;padding:0 56px;box-sizing:border-box">
+
+  <header style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:24px 0;margin-bottom:8px">
+    <a href="index.html" aria-label="壹個ABOX 首頁" style="display:block;line-height:0;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F,8px 8px 0 4px #FFC93C"><img src="images/logo.jpg" alt="壹個ABOX 盒子壹個" style="display:block;height:72px;width:auto"></a>
+    <nav aria-label="主選單" style="display:flex;gap:14px;font-size:15px;font-weight:900;flex-wrap:wrap;justify-content:flex-end">
+      <a href="guide.html" style="text-decoration:none;padding:8px 14px;background:#FFC93C;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">購物說明</a>
+      <a href="shop.html" style="text-decoration:none;padding:8px 14px;background:#1F5FBF;color:#FFF3D6;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">商品傳送門</a>
+      <a href="https://shopee.tw/abox.odm" target="_blank" rel="noopener" style="text-decoration:none;padding:8px 14px;background:#B3261E;color:#FFF3D6;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">前往蝦皮賣場</a>
+      <a href="https://oashop.line.me/shops/@abox.odm" target="_blank" rel="noopener" style="text-decoration:none;padding:8px 14px;background:#06C755;color:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">前往 LINE 官方賣場</a>
+    </nav>
+  </header>
+
+  <div style="height:16px;background:repeating-linear-gradient(90deg,#B3261E 0 16px,#FFC93C 16px 32px,#1F5FBF 32px 48px,transparent 48px 56px);margin-bottom:24px"></div>
+  <section style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin:24px 0 40px">
+    <div>
+      <span style="display:inline-block;font-family:'Press Start 2P',monospace;font-size:11px;background:#1B1B2F;color:#FFC93C;padding:6px 10px;margin-bottom:16px">ALL ITEMS</span>
+      <h1 style="margin:0;font-size:48px;font-weight:900;line-height:1.2;color:#1F5FBF;text-shadow:4px 4px 0 #B3261E,8px 8px 0 #FFC93C">全部商品</h1>
+    </div>
+    <span style="font-size:16px;font-weight:900;background:#FFC93C;padding:4px 14px;box-shadow:-6px 6px 0 0 #B3261E">共 74 款・點商品看詳細</span>
+  </section>
+
+  <section aria-label="搜尋商品" style="margin-bottom:40px">
+    <label for="abox-search" style="display:block;font-size:16px;font-weight:900;margin-bottom:12px">搜尋商品（可輸入樂高型號、尺寸或關鍵字，例如：42207、滑門、35x30）</label>
+    <div style="display:flex;gap:16px;align-items:stretch;flex-wrap:wrap">
+      <input id="abox-search" type="search" autocomplete="off" placeholder="輸入關鍵字搜尋 74 款商品" style="flex:1 1 320px;min-height:56px;box-sizing:border-box;padding:0 20px;border:0;background:#FFFFFF;font:inherit;font-size:18px;font-weight:700;color:#1B1B2F;outline:none;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+      <button type="button" id="abox-clear" style="min-height:56px;padding:0 24px;border:0;background:#FFC93C;font:inherit;font-size:16px;font-weight:900;color:#1B1B2F;cursor:pointer;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">清除</button>
+    </div>
+    <p style="margin:16px 0 0;font-size:15px;font-weight:900;color:#1F5FBF" aria-live="polite"><span id="status">共 74 款商品</span></p>
+  </section>
+
+  <section style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:32px;padding-bottom:96px">
+      <a data-s="【abox】高透明壓克力 67.5x12x22cm 黏合一體免組裝 適用樂高10241 馬士基貨櫃船 貨輪 防塵盒 展示 透明 黑 白" href="p-322608564.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322608564_1.jpg" alt="高透明壓克力 67.5x12x22cm 黏合一體免組裝 適用樂高10241 馬士基貨櫃船 貨輪 防塵盒 展示" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透明壓克力 67.5x12x22cm 黏合一體免組裝 適用樂高10241 馬士基貨櫃船 貨輪 防塵盒 展示</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,150</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】 高透光 壓克力 人偶 盲盒扭蛋滑門 防塵盒 收納盒 展示盒" href="p-322602729.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602729_1.jpg" alt="高透光 壓克力 人偶 盲盒扭蛋滑門 防塵盒 收納盒 展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光 壓克力 人偶 盲盒扭蛋滑門 防塵盒 收納盒 展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 320</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光 壓克力 杯緣子 扭蛋 盲盒 人偶 公仔 展示 三層架" href="p-322602728.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602728_1.jpg" alt="高透光 壓克力 杯緣子 扭蛋 盲盒 人偶 公仔 展示 三層架" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光 壓克力 杯緣子 扭蛋 盲盒 人偶 公仔 展示 三層架</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 570</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】 一體成型免組裝 破損包換 高透明壓克力1/6 12寸/12吋人偶展示盒防塵櫃 透明底 黑底 白底" href="p-322602727.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602727_1.jpg" alt="一體成型免組裝 破損包換 高透明壓克力1/6 12寸/12吋人偶展示盒防塵櫃" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">一體成型免組裝 破損包換 高透明壓克力1/6 12寸/12吋人偶展示盒防塵櫃</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 980</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光 壓克力 樂高 lego 迪士尼城堡 71040 專用 罩式展示盒(內50x35x80) 透明底下單區 黑底下標區 白底下標區" href="p-322602723.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602723_1.jpg" alt="高透光 壓克力 樂高 LEGO 迪士尼城堡 71040 專用 罩式展示盒(內50x35x80)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光 壓克力 樂高 LEGO 迪士尼城堡 71040 專用 罩式展示盒(內50x35x80)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 3,400</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 公仔人偶 滑門壓克力盒/展示盒/防塵盒(內12x12x18) 黑底（每箱最多六個） 透明底（每箱最多六個 白底（每箱最多六個）" href="p-322602721.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602721_1.jpg" alt="高透光壓克力 公仔人偶 滑門壓克力盒/展示盒/防塵盒(內12x12x18)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 公仔人偶 滑門壓克力盒/展示盒/防塵盒(內12x12x18)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 210</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力lego 樂高 76120 43014 43017 43022 43023罩式展示盒 黑底 白底" href="p-322602715.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602715_1.jpg" alt="高透光壓克力LEGO 樂高 76120 43014 43017 43022 43023罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力LEGO 樂高 76120 43014 43017 43022 43023罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 570</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力lego 10298 vespa 偉士牌 罩式展示盒(10279可用) 黑底 白底" href="p-322602714.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602714_1.jpg" alt="高透光壓克力LEGO 10298 Vespa 偉士牌 罩式展示盒(10279可用)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力LEGO 10298 Vespa 偉士牌 罩式展示盒(10279可用)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 950</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 1:24模型車 可堆疊罩式展示盒(樂高 speed系列可用/內23x10x10) 內高10cm/黑底 內高6cm/黑底 內高10cm/白底 內高10cm/透底 內高6cm/白底 內高6cm/透底" href="p-322602707.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602707_1.jpg" alt="高透光壓克力 1:24模型車 可堆疊罩式展示盒(樂高 speed系列可用/內23x10x10)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 1:24模型車 可堆疊罩式展示盒(樂高 speed系列可用/內23x10x10)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 200 – 240</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力樂高10220 10252 10242 10271 21313 21317通用展示盒 白底（一箱只能一個） 黑底（一箱只能一個）" href="p-322602704.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602704_1.jpg" alt="高透光壓克力樂高10220 10252 10242 10271 21313 21317通用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力樂高10220 10252 10242 10271 21313 21317通用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 610</span>
+      </a>
+      
+      <a data-s="【abox】高透光壓克力 lego 樂高 42056 保時捷/42083布加迪chiron/42115 sian 展示盒 黑底 白底 透明底" href="p-322602702.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602702_1.jpg" alt="高透光壓克力 LEGO 樂高 42056 保時捷/42083布加迪Chiron/42115 sian 展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 LEGO 樂高 42056 保時捷/42083布加迪Chiron/42115 sian 展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,780</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 人偶 扭蛋 展示四階梯" href="p-322602696.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602696_1.jpg" alt="高透光壓克力 人偶 扭蛋 展示四階梯" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 人偶 扭蛋 展示四階梯</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 450</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力人偶 公仔 盲盒 模型 展示三階梯 置物架 全透明 白色" href="p-322602689.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602689_1.jpg" alt="高透光壓克力人偶 公仔 盲盒 模型 展示三階梯 置物架" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力人偶 公仔 盲盒 模型 展示三階梯 置物架</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 550</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力樂高 lego 泰姬瑪哈陵/10189,10256專用展示盒 lo 黑底 白底" href="p-322602667.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602667_1.jpg" alt="高透光壓克力樂高 LEGO 泰姬瑪哈陵/10189,10256專用展示盒 LO" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力樂高 LEGO 泰姬瑪哈陵/10189,10256專用展示盒 LO</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 3,120</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力一體成型罩式模型展示盒/壓克力公仔盒 透明底 黑底 白底" href="p-322602666.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602666_1.jpg" alt="高透光壓克力一體成型罩式模型展示盒/壓克力公仔盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力一體成型罩式模型展示盒/壓克力公仔盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 180</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力1/6 12寸/12吋人偶罩式展示盒(內20x20x35) 白底 黑底" href="p-322602665.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602665_1.jpg" alt="高透光壓克力1/6 12寸/12吋人偶罩式展示盒(內20x20x35)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力1/6 12寸/12吋人偶罩式展示盒(內20x20x35)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 730</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高lego 旋轉木馬10257/10260美式餐廳 專用展示盒 白底 黑底" href="p-322602660.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602660_1.jpg" alt="高透光壓克力 樂高LEGO 旋轉木馬10257/10260美式餐廳 專用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高LEGO 旋轉木馬10257/10260美式餐廳 專用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,650</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力樂高lego 21368 花生漫畫 史努比的狗屋 一體成型展示盒 白底 黑底" href="p-322602649.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602649_1.jpg" alt="高透光壓克力樂高LEGO 21368 花生漫畫 史努比的狗屋 一體成型展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力樂高LEGO 21368 花生漫畫 史努比的狗屋 一體成型展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 570</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力罩式展示盒(內39x28x74/庫柏力克bearbrick 1000%專用) 白底 透明底 黑底" href="p-322602639.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602639_1.jpg" alt="高透光壓克力罩式展示盒(內39x28x74/庫柏力克bearbrick 1000%專用)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力罩式展示盒(內39x28x74/庫柏力克bearbrick 1000%專用)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 2,550</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高 lego 72050瑪利歐 路易吉 42110 landrover通用展示盒 黑底 白底" href="p-322602629.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602629_1.jpg" alt="高透光壓克力 樂高 LEGO 72050瑪利歐 路易吉 42110 LandRover通用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高 LEGO 72050瑪利歐 路易吉 42110 LandRover通用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 1,270</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力lego f1 法拉利42207 42206 42141 42171通用罩式展示盒" href="p-322602626.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602626_1.jpg" alt="高透光壓克力LEGO  F1 法拉利42207 42206 42141 42171通用罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力LEGO  F1 法拉利42207 42206 42141 42171通用罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,660</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力樂高42159 mt-10 sp/42130 bmw m1000 rr 通用展示盒 透底 黑底" href="p-322602624.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602624_1.jpg" alt="高透光壓克力樂高42159 MT-10 SP/42130 bmw m1000 rr 通用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力樂高42159 MT-10 SP/42130 bmw m1000 rr 通用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 1,250</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力lego 43222 disney castle迪士尼城堡 100週年 罩式展示盒 黑底 白底 透明底" href="p-322602621.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602621_1.jpg" alt="高透光壓克力LEGO 43222 Disney Castle迪士尼城堡 100週年 罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力LEGO 43222 Disney Castle迪士尼城堡 100週年 罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 4,520</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高 lego 21333 starry night 梵谷 星夜 專用展示盒 罩式白底 壁掛版 罩式黑底" href="p-322602620.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602620_1.jpg" alt="高透光壓克力 樂高 LEGO 21333 Starry Night 梵谷 星夜 專用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高 LEGO 21333 Starry Night 梵谷 星夜 專用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 920 – 1,460</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 lego 31208 葛飾北齋 神奈川沖浪裏 壁掛 站立 專用展示盒" href="p-322602619.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602619_1.jpg" alt="高透光壓克力 LEGO 31208 葛飾北齋 神奈川沖浪裏 壁掛 站立 專用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 LEGO 31208 葛飾北齋 神奈川沖浪裏 壁掛 站立 專用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,590</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 lego 21060 建築系列 姬路城 himeji castle 罩式專用展示盒 黑色 白色 透明" href="p-322602613.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602613_1.jpg" alt="高透光壓克力 LEGO 21060 建築系列 姬路城 Himeji Castle 罩式專用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 LEGO 21060 建築系列 姬路城 Himeji Castle 罩式專用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 900</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高lego 10294 鐵達尼號 titanic 罩式 專用展示盒 黑底 白底 透明底" href="p-322602587.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602587_1.jpg" alt="高透光壓克力 樂高LEGO 10294 鐵達尼號 Titanic 罩式 專用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高LEGO 10294 鐵達尼號 Titanic 罩式 專用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 4,500</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高 lego 31218 art 系列 日本櫻花美景 日本盛櫻美景 專用展示盒" href="p-322602570.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602570_1.jpg" alt="高透光壓克力 樂高 LEGO 31218 Art 系列 日本櫻花美景 日本盛櫻美景 專用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高 LEGO 31218 Art 系列 日本櫻花美景 日本盛櫻美景 專用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 1,040</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力展示盒 35x30x35cm 適用樂高72154/11382 透明防塵 模型公仔收藏 黑底 白底 透明底" href="p-322602569.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602569_1.jpg" alt="高透光壓克力展示盒 35x30x35cm 適用樂高72154/11382 透明防塵 模型公仔收藏" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力展示盒 35x30x35cm 適用樂高72154/11382 透明防塵 模型公仔收藏</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,350</span>
+      </a>
+      
+      <a data-s="【abox】高透明壓克力30x30x40cm 一體成型免組裝防塵展示盒 適用樂高72168寶可夢烈空座 模型 公仔展示櫃 透明 黑 白" href="p-322602494.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322602494_1.jpg" alt="高透明壓克力30x30x40cm 一體成型免組裝防塵展示盒 適用樂高72168寶可夢烈空座 模型 公仔展示櫃" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透明壓克力30x30x40cm 一體成型免組裝防塵展示盒 適用樂高72168寶可夢烈空座 模型 公仔展示櫃</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 1,320</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力樂高lego 11377 魔戒 米那斯提力斯 一體成型白城專用展示盒 罩式黑底 罩式白底 罩式透明底 磁吸黑底 磁吸白底 磁吸透明底" href="p-322601814.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322601814_1.jpg" alt="高透光壓克力樂高LEGO 11377 魔戒 米那斯提力斯 一體成型白城專用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力樂高LEGO 11377 魔戒 米那斯提力斯 一體成型白城專用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 4,520 – 4,800</span>
+      </a>
+      
+      <a data-s="【abox在台一體非組裝】高透光壓克力樂高lego 31221 吻gustav klimt the kiss 壁掛展示盒" href="p-322598877.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322598877_1.jpg" alt="高透光壓克力樂高LEGO 31221 吻Gustav Klimt The Kiss 壁掛展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力樂高LEGO 31221 吻Gustav Klimt The Kiss 壁掛展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 2,130</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力罩式展示盒(庫柏力克bearbrick 400%+100% 500%專用) 黑底 白底 透明底 加購100%站立座" href="p-322523005.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322523005_1.jpg" alt="高透光壓克力罩式展示盒(庫柏力克bearbrick 400%+100% 500%專用)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力罩式展示盒(庫柏力克bearbrick 400%+100% 500%專用)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 30 – 470</span>
+      </a>
+      
+      <a data-s="【abox台灣自產自銷】高透光壓克力 人偶 滑門展示盒 庫柏力克 bearbrick 400% 500%坐姿可用） 黑底 白底" href="p-322523004.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322523004_1.jpg" alt="高透光壓克力 人偶 滑門展示盒 庫柏力克 bearbrick 400% 500%坐姿可用）" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 人偶 滑門展示盒 庫柏力克 bearbrick 400% 500%坐姿可用）</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 380</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高lego 31220 克勞德 莫內 睡蓮池上的拱橋 art系列 專用展示盒" href="p-322523001.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322523001_1.jpg" alt="高透光壓克力 樂高LEGO 31220 克勞德 莫內 睡蓮池上的拱橋 Art系列 專用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高LEGO 31220 克勞德 莫內 睡蓮池上的拱橋 Art系列 專用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,690</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 lego 樂高 76419 哈利波特 霍格華茲城堡與土地 專用罩式展示盒" href="p-322523000.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322523000_1.jpg" alt="高透光壓克力 LEGO 樂高 76419 哈利波特 霍格華茲城堡與土地 專用罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 LEGO 樂高 76419 哈利波特 霍格華茲城堡與土地 專用罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 900</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高 lego 21058 建築系列 吉薩金字塔 專用罩式展示盒" href="p-322522999.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522999_1.jpg" alt="高透光壓克力 樂高 LEGO 21058 建築系列 吉薩金字塔 專用罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高 LEGO 21058 建築系列 吉薩金字塔 專用罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,100</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 人偶 模型 公仔 鏡面收納展示盒(內25x25x40 樂高76344 適用) 罩式 / 黑底 背鏡面上抽滑門 / 黑底 罩式 / 白底 背鏡面上抽滑門 / 白底 罩式 / 透明底 背鏡面上抽滑門 / 透明底" href="p-322522996.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522996_1.jpg" alt="高透光壓克力 人偶 模型 公仔 鏡面收納展示盒(內25x25x40 樂高76344 適用)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 人偶 模型 公仔 鏡面收納展示盒(內25x25x40 樂高76344 適用)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 1,040 – 1,300</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光 壓克力 杯緣子 盲盒 扭蛋 樂高 人偶 公仔 三層架 展示盒 (wcf 摩比95%適用) 單買層架無配件 若需其餘配件請私訊另開選項" href="p-322522993.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522993_1.jpg" alt="高透光 壓克力 杯緣子 盲盒 扭蛋 樂高 人偶 公仔 三層架 展示盒 (wcf 摩比95%適用)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光 壓克力 杯緣子 盲盒 扭蛋 樂高 人偶 公仔 三層架 展示盒 (wcf 摩比95%適用)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 740</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 35cm公仔 人偶 扭蛋 展示五階梯" href="p-322522991.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522991_1.jpg" alt="高透光壓克力 35cm公仔 人偶 扭蛋 展示五階梯" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 35cm公仔 人偶 扭蛋 展示五階梯</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 660</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 公仔 人偶 模型 滑門展示盒(內20x20x25) 黑底 白底" href="p-322522988.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522988_1.jpg" alt="高透光壓克力 公仔 人偶 模型 滑門展示盒(內20x20x25)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 公仔 人偶 模型 滑門展示盒(內20x20x25)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 550</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力磁吸開關門式展示盒(內40x15x20 lego 愛迪達 10282 杜卡迪 可用) 黑底 白底" href="p-322522987.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522987_1.jpg" alt="高透光壓克力磁吸開關門式展示盒(內40x15x20 lego 愛迪達 10282 杜卡迪 可用)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力磁吸開關門式展示盒(內40x15x20 lego 愛迪達 10282 杜卡迪 可用)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 900</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力樂高lego 31215 梵谷 向日葵 art系列 專用 壁掛 展示盒" href="p-322522985.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522985_1.jpg" alt="高透光壓克力樂高LEGO 31215 梵谷 向日葵 Art系列 專用 壁掛 展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力樂高LEGO 31215 梵谷 向日葵 Art系列 專用 壁掛 展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,660</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高 lego 11389 極限返航 聖母計劃 hail mary 專用罩式展示盒 黑底 白底 透明底" href="p-322522974.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522974_1.jpg" alt="高透光壓克力 樂高 LEGO 11389 極限返航 聖母計劃 hail mary 專用罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高 LEGO 11389 極限返航 聖母計劃 hail mary 專用罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 1,200</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力人偶公仔罩式展示盒(內30x30x30) 黑底 白底" href="p-322522447.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522447_1.jpg" alt="高透光壓克力人偶公仔罩式展示盒(內30x30x30)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力人偶公仔罩式展示盒(內30x30x30)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,090</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力防塵罩式展示盒(內25x25x15) 黑底 白底" href="p-322522446.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522446_1.jpg" alt="高透光壓克力防塵罩式展示盒(內25x25x15)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力防塵罩式展示盒(內25x25x15)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 600</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 25x20x35cm 模型罩式展示盒 防塵盒(泡泡瑪特 400%+100%可放） 黑底 白底" href="p-322522445.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522445_1.jpg" alt="高透光壓克力 25x20x35cm 模型罩式展示盒 防塵盒(泡泡瑪特 400%+100%可放）" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 25x20x35cm 模型罩式展示盒 防塵盒(泡泡瑪特 400%+100%可放）</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 745</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】 高透光壓克力1/6 12寸/12吋人偶罩式展示盒(內25x25x35)" href="p-322522440.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522440_1.jpg" alt="高透光壓克力1/6 12寸/12吋人偶罩式展示盒(內25x25x35)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力1/6 12寸/12吋人偶罩式展示盒(內25x25x35)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 975</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高 lego 31213 蒙娜麗莎 mona lisa 壁掛 專用展示盒" href="p-322522439.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522439_1.jpg" alt="高透光壓克力 樂高 LEGO 31213  蒙娜麗莎 Mona Lisa 壁掛 專用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高 LEGO 31213  蒙娜麗莎 Mona Lisa 壁掛 專用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 800</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力lego 21332 地球儀 or 1/6 12寸/12吋人偶 罩式公仔展示盒 黑底 白底" href="p-322522413.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522413_1.jpg" alt="高透光壓克力LEGO 21332 地球儀 or 1/6 12寸/12吋人偶 罩式公仔展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力LEGO 21332 地球儀 or 1/6 12寸/12吋人偶 罩式公仔展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 1,415</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光 壓克力lego 10315 icons 系列 寧靜庭園 罩式 防塵 展示盒 展示櫃" href="p-322522412.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522412_1.jpg" alt="高透光 壓克力LEGO 10315 Icons 系列 寧靜庭園 罩式 防塵 展示盒 展示櫃" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光 壓克力LEGO 10315 Icons 系列 寧靜庭園 罩式 防塵 展示盒 展示櫃</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 795</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光 壓克力 扭蛋 盲盒 人偶 公仔 三階 展示階梯" href="p-322522411.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522411_1.jpg" alt="高透光 壓克力 扭蛋 盲盒 人偶 公仔 三階 展示階梯" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光 壓克力 扭蛋 盲盒 人偶 公仔 三階 展示階梯</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 270</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高 lego 21357 迪士尼皮克斯頑皮跳跳燈 模型 防塵 展示盒 黑底 白底" href="p-322522410.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522410_1.jpg" alt="高透光壓克力 樂高 LEGO 21357 迪士尼皮克斯頑皮跳跳燈 模型 防塵 展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高 LEGO 21357 迪士尼皮克斯頑皮跳跳燈 模型 防塵 展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 655</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光 壓克力 雙層 黏土 人偶 景品 展示架" href="p-322522405.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522405_1.jpg" alt="高透光 壓克力 雙層 黏土 人偶 景品 展示架" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光 壓克力 雙層 黏土 人偶 景品 展示架</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 795</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力扭蛋/人偶/公仔/模型/增高架/展示架/展示ㄇ架（一組五入）" href="p-322522404.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522404_1.jpg" alt="高透光壓克力扭蛋/人偶/公仔/模型/增高架/展示架/展示ㄇ架（一組五入）" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力扭蛋/人偶/公仔/模型/增高架/展示架/展示ㄇ架（一組五入）</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 360</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光 壓克力 lego 21063 建築系列 新天鵝堡 罩式專用 展示盒" href="p-322522403.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522403_1.jpg" alt="高透光 壓克力 LEGO 21063 建築系列 新天鵝堡 罩式專用 展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光 壓克力 LEGO 21063 建築系列 新天鵝堡 罩式專用 展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 1,300</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 25x25x25正方 模型展示盒 黑底 白底" href="p-322522401.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522401_1.jpg" alt="高透光壓克力 25x25x25正方 模型展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 25x25x25正方 模型展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 775</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高 lego 42110 landrover defender 專用展示盒 黑底 白底" href="p-322522400.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522400_1.jpg" alt="高透光壓克力 樂高 LEGO 42110 LandRover Defender 專用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高 LEGO 42110 LandRover Defender 專用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 1,330</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力防塵滑門展示盒(內15x15x15) 白底 黑底 透明底" href="p-322522399.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522399_1.jpg" alt="高透光壓克力防塵滑門展示盒(內15x15x15)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力防塵滑門展示盒(內15x15x15)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 250</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力防塵滑門展示盒(內22x9x14.5) 黑底 白底" href="p-322522398.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522398_1.jpg" alt="高透光壓克力防塵滑門展示盒(內22x9x14.5)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力防塵滑門展示盒(內22x9x14.5)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 260</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高 lego 11370 icons 怪奇物語 克里爾家 專用罩式展示盒 黑底 白底 透明底" href="p-322522397.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522397_1.jpg" alt="高透光壓克力 樂高 LEGO 11370 icons 怪奇物語 克里爾家 專用罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高 LEGO 11370 icons 怪奇物語 克里爾家 專用罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,570</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力橫躺直立兩用展示滑門盒 全透明 直立底白 直立底黑 橫躺底黑" href="p-322522396.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522396_1.jpg" alt="高透光壓克力橫躺直立兩用展示滑門盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力橫躺直立兩用展示滑門盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 995</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 樂高 lego f1法拉利 安全帽 43014 43022 罩式展示盒 黑底 白底" href="p-322522395.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322522395_1.jpg" alt="高透光壓克力 樂高 LEGO F1法拉利 安全帽 43014 43022  罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 樂高 LEGO F1法拉利 安全帽 43014 43022  罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 360</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力樂高lego f1 法拉利 安全帽43014 43022 一體成型 磁吸門展示盒" href="p-322521885.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521885_1.jpg" alt="高透光壓克力樂高LEGO F1 法拉利 安全帽43014 43022 一體成型 磁吸門展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力樂高LEGO F1 法拉利 安全帽43014 43022 一體成型 磁吸門展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 750</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】 高透光 壓克力樂高 lego 21318 樹屋 tree house 罩式 展示盒 黑底 白底 透明底" href="p-322521880.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521880_1.jpg" alt="高透光 壓克力樂高 LEGO 21318 樹屋 Tree House 罩式 展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光 壓克力樂高 LEGO 21318 樹屋 Tree House 罩式 展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,850</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力lego樂高 71043霍格華茲城堡壓克力展示盒 黑底 白底 透明底" href="p-322521879.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521879_1.jpg" alt="高透光壓克力LEGO樂高 71043霍格華茲城堡壓克力展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力LEGO樂高 71043霍格華茲城堡壓克力展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 4,690</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力35cm五階階梯專用罩式展示盒(內35.5x30x30) 單買空盒 階梯＋盒子" href="p-322521878.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521878_1.jpg" alt="高透光壓克力35cm五階階梯專用罩式展示盒(內35.5x30x30)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力35cm五階階梯專用罩式展示盒(內35.5x30x30)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 1,245 – 1,790</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 lego 樂高 21323 grand piano 古典鋼琴 罩式展示盒 黑底 白底 透明底" href="p-322521877.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521877_1.jpg" alt="高透光壓克力 LEGO 樂高 21323 Grand Piano 古典鋼琴 罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 LEGO 樂高 21323 Grand Piano 古典鋼琴 罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 2,290</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力樂高 lego侏羅紀世界 恐龍化石 暴龍 76968 專用罩式展示盒 黑底 白底 透明底" href="p-322521876.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521876_1.jpg" alt="高透光壓克力樂高 LEGO侏羅紀世界 恐龍化石 暴龍  76968 專用罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力樂高 LEGO侏羅紀世界 恐龍化石 暴龍  76968 專用罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 3,485</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力 lego 樂高 42210 gtr r34 42125 法拉利488 通用展示盒 黑底 白底 透明底" href="p-322521875.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521875_1.jpg" alt="高透光壓克力 LEGO 樂高 42210 GTR R34 42125 法拉利488 通用展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力 LEGO 樂高 42210 GTR R34 42125 法拉利488 通用展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 1,000</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力公仔人偶展示盒(brickheadz 大頭系列 wcf可適用） 黑底 白底 透明底" href="p-322521874.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521874_1.jpg" alt="高透光壓克力公仔人偶展示盒(brickheadz 大頭系列 wcf可適用）" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力公仔人偶展示盒(brickheadz 大頭系列 wcf可適用）</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 130</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力lego 樂高 寶可夢 神奇寶貝 72151 伊布 罩式展示盒(內20x20x20) 黑底 白底" href="p-322521873.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521873_1.jpg" alt="高透光壓克力LEGO 樂高 寶可夢 神奇寶貝 72151 伊布 罩式展示盒(內20x20x20)" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力LEGO 樂高 寶可夢 神奇寶貝 72151 伊布 罩式展示盒(內20x20x20)</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 510</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力lego 樂高 f1 安全帽43014 43017 43022 43023罩式展示盒 黑底 白底" href="p-322521871.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521871_1.jpg" alt="高透光壓克力LEGO 樂高 F1 安全帽43014 43017 43022 43023罩式展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力LEGO 樂高 F1 安全帽43014 43017 43022 43023罩式展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#1F5FBF">NT$ 570</span>
+      </a>
+      
+      <a data-s="【abox在台自產自銷】高透光壓克力樂高lego 11380 公路車 一體成型展示盒 黑底 白底 透明底" href="p-322521854.html" style="display:flex;flex-direction:column;text-decoration:none;background:#FFFFFF;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">
+        <img src="images/322521854_1.jpg" alt="高透光壓克力樂高LEGO 11380 公路車 一體成型展示盒" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:4px solid #1B1B2F">
+        <span style="display:block;padding:14px 16px 0;font-size:15px;font-weight:900;line-height:1.5;color:#1B1B2F">高透光壓克力樂高LEGO 11380 公路車 一體成型展示盒</span>
+        <span style="display:block;padding:10px 16px 16px;margin-top:auto;font-size:20px;font-weight:900;color:#B3261E">NT$ 2,100</span>
+      </a>
+      
+  </section>
+  <div id="none-msg" hidden style="margin:-48px 0 96px;background:#FFFFFF;padding:28px 32px;font-size:17px;font-weight:700;box-shadow:0 -4px 0 0 #1B1B2F,0 4px 0 0 #1B1B2F,-4px 0 0 0 #1B1B2F,4px 0 0 0 #1B1B2F">找不到符合的商品。換個關鍵字試試，或<a href="https://line.me/R/ti/p/@abox.odm" target="_blank" rel="noopener" style="color:#06C755;font-weight:900">LINE 加好友 @abox.odm</a> 傳尺寸給我們，可以客製化。</div>
+  
+
+  <footer style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:32px 0 48px;border-top:8px solid #1B1B2F;font-size:14px;font-weight:700">
+    <span style="display:flex;align-items:center;gap:14px"><img src="images/logo.jpg" alt="壹個ABOX" style="display:block;height:40px;width:auto;box-shadow:0 -3px 0 0 #1B1B2F,0 3px 0 0 #1B1B2F,-3px 0 0 0 #1B1B2F,3px 0 0 0 #1B1B2F">壹個ABOX · 蝦皮 · LINE 官方賣場 · IG · FB</span>
+    <span>客服專線 0917-543-250 · 桃園市中壢區水青路502號</span>
+  </footer>
+
+</div>
+<script>
+(function(){
+var inp=document.querySelector('input[type=search]'),clr=document.getElementById('abox-clear'),st=document.getElementById('status'),none=document.getElementById('none-msg');
+var cards=[].slice.call(document.querySelectorAll('a[data-s]'));
+function norm(x){return x.toLowerCase().replace(/[×*＊]/g,'x').replace(/\s+/g,' ').trim();}
+function run(){var raw=inp.value,w=norm(raw).split(' ').filter(Boolean),n=0;
+cards.forEach(function(c){var t=c.getAttribute('data-s'),ok=w.every(function(k){return t.indexOf(k)>-1;});c.style.display=ok?'':'none';if(ok)n++;});
+st.textContent=w.length?'找到 '+n+' 款符合「'+raw.trim()+'」的商品':'共 '+cards.length+' 款商品';none.hidden=n!==0;}
+inp.addEventListener('input',run);
+clr.addEventListener('click',function(){inp.value='';run();inp.focus();});
+})();
+</script>
+</body>
+</html>
